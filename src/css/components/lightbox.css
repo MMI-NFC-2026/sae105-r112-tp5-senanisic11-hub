@@ -11,3 +11,8 @@ img[data-full-img] {
 #lightbox[open] {
   animation: zoom-in 600ms;
 }
+@keyframes zoom-in {
+  from {
+    transform: scale(0.1);
+  }
+}
