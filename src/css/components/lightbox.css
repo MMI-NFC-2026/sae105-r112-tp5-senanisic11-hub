@@ -16,3 +16,7 @@ img[data-full-img] {
     transform: scale(0.1);
   }
 }
+
+dialog#lightbox::backdrop {
+  animation: fade-in 3s;
+}
