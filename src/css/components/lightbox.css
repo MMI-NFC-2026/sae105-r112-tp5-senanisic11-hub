@@ -1,3 +1,13 @@
 /**
 * Lightbox
 */
+
+img[data-full-img] {
+  cursor: pointer;
+}
+
+#lightbox {
+}
+#lightbox[open] {
+  animation: zoom-in 600ms;
+}
